@@ -50,7 +50,7 @@ export default {
   // 开发代理（与原来 webpack devServer 一致）
   proxy: {
     '/api': {
-      target: 'http://localhost:7001/',
+      target: 'http://pw_back:5219',
       changeOrigin: true
     }
   },
