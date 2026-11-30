@@ -1,18 +1,18 @@
 <template>
     <nav id="nav">
-        <a href="/" class="brand">诗酒剑歌</a>
+        <a href="/blog" class="brand">诗酒剑歌</a>
 
         <!--功能菜单 start-->
         <div class="nav-list">
             <ul>
                 <li class="nav-item">
-                    <a class="nav-link" href="/#/"> <span class="icon-pw-home"></span>Home</a>
+                    <a class="nav-link" href="/blog/#/"> <span class="icon-pw-home"></span>Home</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="/#/blog/list"><span class="icon-pw-doc"></span>Blog</a>
+                    <a class="nav-link" href="/blog/#/blog/list"><span class="icon-pw-doc"></span>Blog</a>
                 </li>
                 <li class="nav-item">
-                    <a href="/#/about">
+                    <a href="/blog/#/about">
                         <span class="icon-pw-info-circled"></span>About me
                     </a>
                 </li>
