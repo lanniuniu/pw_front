@@ -140,7 +140,7 @@
                     params.token = this._getCookie('token');
                     params.encodePassword = CryptoJS.AES.encrypt(password, params.csrfToken).toString();
                     let self = this;
-                    self.$http.post('/api/user/login', params).then(response => {
+                    self.$http.post('/blog/api/user/login', params).then(response => {
                         let newsTips = document.querySelector(".newsTips");
                         if (response.body.code === 200) {
                             self.newsTips.background = 'success';
@@ -208,7 +208,7 @@
                 let password = document.querySelector("#password").value.toString();
                 params.csrfToken = this._getCookie('csrfToken');
                 params.encodePassword = CryptoJS.AES.encrypt(password, params.csrfToken).toString();
-                this.$http.post('/api/user/add', params).then(response => {
+                this.$http.post('/blog/api/user/add', params).then(response => {
                     // alert(response.msg)
                 });
             },

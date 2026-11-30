@@ -72,7 +72,7 @@
                 }
                 query.csrfToken = this._getCookie('csrfToken');
                 let self = this;
-                this.$http.get('/api/blog/list', {params: query}).then((response) => {
+                this.$http.get('/blog/api/blog/list', {params: query}).then((response) => {
                     if (response.body.code === 200) {
                         self.table.data = response.body.data.data.map((value) => {
                             let releaseDate = new Date(value.releaseDate);
@@ -95,7 +95,7 @@
             //获取所有分类
             getClassify() {
                 let self = this;
-                this.$http.get('/api/blog/classify').then((res) => {
+                this.$http.get('/blog/api/blog/classify').then((res) => {
                     if (res.body.code === 200) {
                         self.classify = res.body.data;
                     } else {

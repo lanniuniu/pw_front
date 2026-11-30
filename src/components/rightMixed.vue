@@ -10,15 +10,10 @@
                     <h1>懒牛牛</h1>
                     <h4>一篇诗，一斗酒，一曲长歌，一剑天涯</h4>
                     <h3>
-                        <span title="点击加我QQ（来者注明原因）"><a class="icon-pw-qq" @click="addQQ"></a></span>
-                        <span title="点击加入QQ群（来者注明原因）"><a class="icon-pw-users" target="_blank"
-                                                         href="https://jq.qq.com/?_wv=1027&k=5g8X2Ap"></a></span>
-                        <span title="邮箱"><a target="_blank" href="mailto:1129638103@qq.com"
+                        <span title="邮箱"><a target="_blank" href="mailto:spiritsliu@gmail.com"
                                             class="icon-pw-mail-alt"></a></span>
                         <span title="Github"><a target="_blank" href="https://github.com/lanniuniu"
                                                 class="icon-pw-github-circled"></a></span>
-                        <span title="微博"><a target="_blank" href="http://weibo.com/shijiujiange"
-                                            class="icon-pw-weibo"></a></span>
                         <span title="日/夜间模式" @click="changeModes"><a :class="modeIcon"></a></span>
                     </h3>
                 </div>
@@ -71,10 +66,6 @@
                     sessionStorage.setItem('mode', 'day');
                     document.querySelector("#cover").style.display = "none"
                 }
-            },
-            //添加qq
-            addQQ() {
-                window.location.href = 'tencent://message/?uin=1129638103&Site=诗酒剑歌&Menu=yes'
             },
         },
     }
