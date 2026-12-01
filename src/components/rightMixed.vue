@@ -102,6 +102,7 @@
                 img {
                     display: inline-block;
                     width: 12rem;
+                    height: 12rem;
                     border-radius: 6rem;
                     border: 2px solid #f6f6f6;
                     position: absolute;
